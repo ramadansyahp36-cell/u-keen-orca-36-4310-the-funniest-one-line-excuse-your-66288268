@@ -7,9 +7,11 @@ import hashlib
 import os
 import sys
 
+# Revised: nine bars puts the machine's own pressure gauge in the
+# joke, and Monday arriving mug-in-hand is the uninvited guest.
 LINE = (
-    "I'm not slow, I'm steeping in denial: my grinder filed for "
-    "weekends off, and Monday keeps showing up uninvited with a mug."
+    "I'm not slow, I'm at nine bars of denial: my grinder filed for "
+    "weekends off, and Monday just showed up uninvited holding a mug."
 )
 MAX_CHARS = 160
 
